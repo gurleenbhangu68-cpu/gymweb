@@ -1,0 +1,40 @@
+body{
+    background-color: #473472;
+}
+.tagline{
+    font-size: 80px;
+    font-weight: 800px;
+
+}
+.imggal img{
+    height: 600px; 
+    aspect-ratio : 9/16; 
+    object-fit: cover; 
+}
+.imggal img:hover{
+    scale:1.1;
+
+}
+.imggal{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 100px 0;
+    background-image: linear-gradient(white,#716196);
+}
+.silderprofile{
+    height: 100px; 
+    width: 100px ;
+    border-radius: 100%;
+}
+.brand{
+    display: flex;
+justify-content: space-evenly;
+}
+.brand img{
+    width: 20%;
+    aspect-ratio: 1/1;
+    object-fit: scale-down;
+    filter: invert(1);
+}
